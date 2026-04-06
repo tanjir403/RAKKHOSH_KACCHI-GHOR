@@ -116,7 +116,7 @@
     }
 
     .mobile-menu-open {
-      max-height: 300px !important;
+      max-height: 350px !important;
       opacity: 1 !important;
       padding-top: 16px;
       padding-bottom: 16px;
@@ -140,21 +140,21 @@
 
   <!-- Decorative Blobs -->
   <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
-    <div class="absolute top-20 left-[-60px] w-72 h-72 bg-orange-500/20 blur-3xl rounded-full float-slow"></div>
-    <div class="absolute top-80 right-[-90px] w-80 h-80 bg-amber-400/10 blur-3xl rounded-full float-fast"></div>
-    <div class="absolute bottom-10 left-1/3 w-72 h-72 bg-red-500/10 blur-3xl rounded-full float-slow"></div>
+    <div class="absolute top-20 left-[-60px] w-60 h-60 md:w-72 md:h-72 bg-orange-500/20 blur-3xl rounded-full float-slow"></div>
+    <div class="absolute top-80 right-[-90px] w-64 h-64 md:w-80 md:h-80 bg-amber-400/10 blur-3xl rounded-full float-fast"></div>
+    <div class="absolute bottom-10 left-1/3 w-60 h-60 md:w-72 md:h-72 bg-red-500/10 blur-3xl rounded-full float-slow"></div>
   </div>
 
   <!-- Navbar -->
   <nav class="sticky top-0 z-50 border-b border-white/10 bg-black/40 backdrop-blur-xl">
-    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
-        <div class="w-12 h-12 rounded-2xl bg-orange-500/20 border border-orange-400/30 flex items-center justify-center text-2xl pulse-soft">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-orange-500/20 border border-orange-400/30 flex items-center justify-center text-xl md:text-2xl pulse-soft shrink-0">
           🍗
         </div>
-        <div>
-          <h1 class="text-2xl md:text-3xl font-extrabold leading-none text-orange-400">Rakkhosh Kacchi</h1>
-          <p class="text-xs text-orange-100/70">Royal Dhakaiya Flavor</p>
+        <div class="min-w-0">
+          <h1 class="text-lg sm:text-2xl md:text-3xl font-extrabold leading-none text-orange-400 truncate">Rakkhosh Kacchi</h1>
+          <p class="text-[10px] sm:text-xs text-orange-100/70">Royal Dhakaiya Flavor</p>
         </div>
       </a>
 
@@ -167,10 +167,10 @@
         <a href="#contact" class="hover:text-orange-400 transition">Contact</a>
       </div>
 
-      <div class="flex items-center gap-3">
-        <button id="cartBtn" class="relative bg-orange-500 hover:bg-orange-600 transition px-5 py-2.5 rounded-full font-semibold glow-orange">
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <button id="cartBtn" class="relative bg-orange-500 hover:bg-orange-600 transition px-3 sm:px-5 py-2 sm:py-2.5 rounded-full text-sm sm:text-base font-semibold glow-orange">
           Cart
-          <span id="cartCount" class="absolute -top-2 -right-2 bg-white text-black text-xs w-6 h-6 rounded-full grid place-items-center font-bold">0</span>
+          <span id="cartCount" class="absolute -top-2 -right-2 bg-white text-black text-[10px] sm:text-xs w-5 h-5 sm:w-6 sm:h-6 rounded-full grid place-items-center font-bold">0</span>
         </button>
 
         <button id="menuToggle" class="md:hidden glass px-3 py-2 rounded-xl text-xl">
@@ -180,7 +180,7 @@
     </div>
 
     <!-- Mobile Menu -->
-    <div id="mobileMenu" class="md:hidden max-h-0 opacity-0 overflow-hidden transition-all duration-300 px-6 border-t border-white/10">
+    <div id="mobileMenu" class="md:hidden max-h-0 opacity-0 overflow-hidden transition-all duration-300 px-4 sm:px-6 border-t border-white/10">
       <div class="flex flex-col gap-4 text-sm font-medium">
         <a href="#home" class="mobile-link hover:text-orange-400 transition">Home</a>
         <a href="#popular" class="mobile-link hover:text-orange-400 transition">Popular</a>
@@ -193,27 +193,27 @@
   </nav>
 
   <!-- Hero -->
-  <section id="home" class="max-w-7xl mx-auto px-6 pt-14 pb-20 md:pt-20 md:pb-28">
-    <div class="grid lg:grid-cols-2 gap-12 items-center">
+  <section id="home" class="max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-16 md:pt-20 md:pb-28">
+    <div class="grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
 
-      <div class="fade-up">
-        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-orange-200 text-sm mb-6">
+      <div class="fade-up order-2 lg:order-1">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-orange-200 text-xs sm:text-sm mb-6">
           <span class="w-2.5 h-2.5 bg-orange-400 rounded-full animate-ping"></span>
           Freshly cooked every day
         </div>
 
-        <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+        <h2 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-5 sm:mb-6">
           Premium <span class="text-orange-400">Kacchi Experience</span><br />
           for Real Food Lovers
         </h2>
 
-        <p class="text-white/70 text-lg leading-8 max-w-xl mb-8">
+        <p class="text-white/70 text-base sm:text-lg leading-7 sm:leading-8 max-w-xl mb-8">
           Slow-cooked basmati rice, juicy marinated mutton, rich spices, fragrant potatoes
           and the royal Dhakaiya taste — served hot, fresh, and unforgettable.
         </p>
 
-        <div class="flex flex-wrap gap-4">
-          <a href="#menu" class="shine bg-orange-500 hover:bg-orange-600 transition px-7 py-3.5 rounded-full font-semibold glow-orange-strong">
+        <div class="flex flex-col sm:flex-row flex-wrap gap-4">
+          <a href="#menu" class="shine bg-orange-500 hover:bg-orange-600 transition px-7 py-3.5 rounded-full font-semibold glow-orange-strong text-center">
             Explore Menu
           </a>
           <button onclick="scrollToOrderForm()" class="glass hover:border-orange-400/40 transition px-7 py-3.5 rounded-full font-semibold">
@@ -221,39 +221,39 @@
           </button>
         </div>
 
-        <div class="grid grid-cols-3 gap-4 mt-10 max-w-xl">
-          <div class="glass rounded-2xl p-4 text-center">
-            <h3 class="text-2xl font-bold text-orange-400">30m</h3>
-            <p class="text-xs text-white/60 mt-1">Fast Delivery</p>
+        <div class="grid grid-cols-3 gap-3 sm:gap-4 mt-10 max-w-xl">
+          <div class="glass rounded-2xl p-3 sm:p-4 text-center">
+            <h3 class="text-xl sm:text-2xl font-bold text-orange-400">30m</h3>
+            <p class="text-[10px] sm:text-xs text-white/60 mt-1">Fast Delivery</p>
           </div>
-          <div class="glass rounded-2xl p-4 text-center">
-            <h3 class="text-2xl font-bold text-orange-400">4.9★</h3>
-            <p class="text-xs text-white/60 mt-1">Top Reviews</p>
+          <div class="glass rounded-2xl p-3 sm:p-4 text-center">
+            <h3 class="text-xl sm:text-2xl font-bold text-orange-400">4.9★</h3>
+            <p class="text-[10px] sm:text-xs text-white/60 mt-1">Top Reviews</p>
           </div>
-          <div class="glass rounded-2xl p-4 text-center">
-            <h3 class="text-2xl font-bold text-orange-400">100%</h3>
-            <p class="text-xs text-white/60 mt-1">Fresh Taste</p>
+          <div class="glass rounded-2xl p-3 sm:p-4 text-center">
+            <h3 class="text-xl sm:text-2xl font-bold text-orange-400">100%</h3>
+            <p class="text-[10px] sm:text-xs text-white/60 mt-1">Fresh Taste</p>
           </div>
         </div>
       </div>
 
-      <div class="relative fade-up">
-        <div class="absolute -inset-6 bg-orange-500/20 blur-3xl rounded-full"></div>
-        <div class="relative glass p-4 rounded-[2rem] glow-orange-strong">
+      <div class="relative fade-up order-1 lg:order-2">
+        <div class="absolute -inset-4 sm:-inset-6 bg-orange-500/20 blur-3xl rounded-full"></div>
+        <div class="relative glass p-3 sm:p-4 rounded-[2rem] glow-orange-strong">
           <img
             src="assets/900x900-angle-Mughol-basmoti-kacci-2.webp"
             alt="Kacchi Biryani"
-            class="w-full h-[520px] object-cover rounded-[1.5rem] float-slow"
+            class="w-full h-[320px] sm:h-[420px] lg:h-[520px] object-cover rounded-[1.5rem] float-slow"
           />
 
-          <div class="absolute bottom-8 left-8 right-8 glass rounded-3xl p-4 flex items-center justify-between">
+          <div class="absolute left-4 right-4 sm:left-8 sm:right-8 bottom-4 sm:bottom-8 glass rounded-3xl p-3 sm:p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div>
-              <p class="text-sm text-white/70">Today’s Hot Pick</p>
-              <h3 class="text-xl font-bold text-orange-400">Special Leg Roast Kacchi</h3>
+              <p class="text-xs sm:text-sm text-white/70">Today’s Hot Pick</p>
+              <h3 class="text-base sm:text-xl font-bold text-orange-400">Special Leg Roast Kacchi</h3>
             </div>
             <button
               onclick="addToCart(2)"
-              class="bg-orange-500 hover:bg-orange-600 transition px-5 py-2 rounded-full font-semibold"
+              class="bg-orange-500 hover:bg-orange-600 transition px-5 py-2 rounded-full font-semibold w-full sm:w-auto"
             >
               Add
             </button>
@@ -265,7 +265,7 @@
   </section>
 
   <!-- Popular -->
-  <section id="popular" class="max-w-7xl mx-auto px-6 py-10 md:py-16 fade-up">
+  <section id="popular" class="max-w-7xl mx-auto px-4 sm:px-6 py-10 md:py-16 fade-up">
     <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
       <div>
         <p class="text-orange-400 font-semibold mb-2">Most Loved Dishes</p>
@@ -284,7 +284,7 @@
             <h3 class="text-2xl font-bold">Kacchi Full</h3>
             <p class="text-white/60 mt-2">Classic full portion with 2 pcs mutton and potato.</p>
           </div>
-          <span class="text-orange-400 font-bold text-xl">৳450</span>
+          <span class="text-orange-400 font-bold text-xl shrink-0">৳450</span>
         </div>
       </div>
 
@@ -295,7 +295,7 @@
             <h3 class="text-2xl font-bold">Special Kacchi</h3>
             <p class="text-white/60 mt-2">Signature platter with mutton leg roast.</p>
           </div>
-          <span class="text-orange-400 font-bold text-xl">৳600</span>
+          <span class="text-orange-400 font-bold text-xl shrink-0">৳600</span>
         </div>
       </div>
 
@@ -306,14 +306,14 @@
             <h3 class="text-2xl font-bold">Kacchi Half</h3>
             <p class="text-white/60 mt-2">Light portion with authentic royal flavor.</p>
           </div>
-          <span class="text-orange-400 font-bold text-xl">৳250</span>
+          <span class="text-orange-400 font-bold text-xl shrink-0">৳250</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Menu -->
-  <section id="menu" class="max-w-7xl mx-auto px-6 py-16 fade-up">
+  <section id="menu" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 fade-up">
     <div class="text-center mb-12">
       <p class="text-orange-400 font-semibold mb-2">Our Menu</p>
       <h2 class="text-3xl md:text-4xl font-extrabold">Choose Your Favorite</h2>
@@ -326,49 +326,49 @@
   </section>
 
   <!-- Gallery -->
-  <section id="gallery" class="max-w-7xl mx-auto px-6 py-16 fade-up">
+  <section id="gallery" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 fade-up">
     <div class="text-center mb-12">
       <p class="text-orange-400 font-semibold mb-2">Food Gallery</p>
       <h2 class="text-3xl md:text-4xl font-extrabold">A Feast for Your Eyes</h2>
     </div>
 
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5">
       <div class="gallery-card overflow-hidden rounded-[1.5rem] glass">
-        <img src="assets/900x900-angle-Mughol-basmoti-kacci-2.webp" class="w-full h-52 object-cover transition duration-500" alt="">
+        <img src="assets/900x900-angle-Mughol-basmoti-kacci-2.webp" class="w-full h-36 sm:h-44 md:h-52 object-cover transition duration-500" alt="">
       </div>
       <div class="gallery-card overflow-hidden rounded-[1.5rem] glass">
-        <img src="assets/Mutton-Leg-Roast-Kacchi-top.webp" class="w-full h-52 object-cover transition duration-500" alt="">
+        <img src="assets/Mutton-Leg-Roast-Kacchi-top.webp" class="w-full h-36 sm:h-44 md:h-52 object-cover transition duration-500" alt="">
       </div>
       <div class="gallery-card overflow-hidden rounded-[1.5rem] glass">
-        <img src="assets/lbfYQ31MYyuch5GVb4ADJLia74izVQpzkOCkrqYOm2oEYvJlH_kO_0pIk-vY07JRRyRID98dwRq4BfR_19GAuD1xL9xkZDnbtyJDbT57jdPysLZOkt-2luRvtR4fL2YW_KIizf6UMJ0SWE_8BDvkQp_OwNlDtf8B-ism2-_I47dh3aHh3_1kIEtXzkReO.jpg" class="w-full h-52 object-cover transition duration-500" alt="">
+        <img src="assets/lbfYQ31MYyuch5GVb4ADJLia74izVQpzkOCkrqYOm2oEYvJlH_kO_0pIk-vY07JRRyRID98dwRq4BfR_19GAuD1xL9xkZDnbtyJDbT57jdPysLZOkt-2luRvtR4fL2YW_KIizf6UMJ0SWE_8BDvkQp_OwNlDtf8B-ism2-_I47dh3aHh3_1kIEtXzkReO.jpg" class="w-full h-36 sm:h-44 md:h-52 object-cover transition duration-500" alt="">
       </div>
       <div class="gallery-card overflow-hidden rounded-[1.5rem] glass">
-        <img src="assets/wNzNXFvZVof5umUp7ThiQcJo0Y9Bc1lmewtTqTs1oMmqdfYsq6d-nZabkyfRqsBpgvwCm3SJCsvoqD60g0J3mNhpz-MRAlJOxybkfbOTAKZ2B7gr0iR88c6BynEu643owVeabvwv_p9AroTq5TIx-otoe7OehJ2btPBd5SmVA0IKDhlsQYYlZUBEh56UHb-.jpg" class="w-full h-52 object-cover transition duration-500" alt="">
+        <img src="assets/wNzNXFvZVof5umUp7ThiQcJo0Y9Bc1lmewtTqTs1oMmqdfYsq6d-nZabkyfRqsBpgvwCm3SJCsvoqD60g0J3mNhpz-MRAlJOxybkfbOTAKZ2B7gr0iR88c6BynEu643owVeabvwv_p9AroTq5TIx-otoe7OehJ2btPBd5SmVA0IKDhlsQYYlZUBEh56UHb-.jpg" class="w-full h-36 sm:h-44 md:h-52 object-cover transition duration-500" alt="">
       </div>
     </div>
   </section>
 
   <!-- Offer -->
-  <section class="max-w-7xl mx-auto px-6 py-10 fade-up">
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 py-10 fade-up">
     <div class="rounded-[2rem] overflow-hidden border border-orange-500/20 bg-gradient-to-r from-orange-500 to-amber-400 text-black">
-      <div class="grid lg:grid-cols-2 gap-8 items-center p-8 md:p-12">
+      <div class="grid lg:grid-cols-2 gap-8 items-center p-6 sm:p-8 md:p-12">
         <div>
-          <p class="uppercase tracking-[0.2em] text-sm font-bold mb-3">Limited Offer</p>
+          <p class="uppercase tracking-[0.2em] text-xs sm:text-sm font-bold mb-3">Limited Offer</p>
           <h2 class="text-3xl md:text-5xl font-extrabold mb-4">Get 20% OFF Today</h2>
-          <p class="text-black/70 text-lg">
+          <p class="text-black/70 text-base sm:text-lg">
             Order now and enjoy special discount on selected items before the timer ends.
           </p>
         </div>
         <div class="text-center lg:text-right">
           <p class="font-semibold mb-3">Offer ends in</p>
-          <div id="timer" class="text-4xl md:text-6xl font-extrabold">60:00</div>
+          <div id="timer" class="text-3xl sm:text-4xl md:text-6xl font-extrabold">60:00</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Reviews -->
-  <section id="reviews" class="max-w-7xl mx-auto px-6 py-16 fade-up">
+  <section id="reviews" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 fade-up">
     <div class="text-center mb-12">
       <p class="text-orange-400 font-semibold mb-2">Testimonials</p>
       <h2 class="text-3xl md:text-4xl font-extrabold">What Customers Say</h2>
@@ -402,57 +402,57 @@
   </section>
 
   <!-- Delivery Form -->
-  <section id="orderFormSection" class="max-w-7xl mx-auto px-6 py-16 fade-up">
+  <section id="orderFormSection" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 fade-up">
     <div class="grid lg:grid-cols-2 gap-8">
-      <div class="glass rounded-[2rem] p-8">
+      <div class="glass rounded-[2rem] p-5 sm:p-8 min-w-0">
         <p class="text-orange-400 font-semibold mb-2">Delivery Details</p>
-        <h2 class="text-3xl font-extrabold mb-6">Complete Your Order</h2>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-6">Complete Your Order</h2>
 
         <div class="space-y-4">
           <input id="customerName" type="text" placeholder="Your Name"
-            class="w-full bg-black/30 border border-white/10 rounded-2xl px-4 py-3 outline-none focus:border-orange-400" />
+            class="w-full min-w-0 bg-black/30 border border-white/10 rounded-2xl px-4 py-3 outline-none focus:border-orange-400" />
 
           <input id="customerPhone" type="text" placeholder="Phone Number"
-            class="w-full bg-black/30 border border-white/10 rounded-2xl px-4 py-3 outline-none focus:border-orange-400" />
+            class="w-full min-w-0 bg-black/30 border border-white/10 rounded-2xl px-4 py-3 outline-none focus:border-orange-400" />
 
           <input id="customerArea" type="text" placeholder="Area / Location"
-            class="w-full bg-black/30 border border-white/10 rounded-2xl px-4 py-3 outline-none focus:border-orange-400" />
+            class="w-full min-w-0 bg-black/30 border border-white/10 rounded-2xl px-4 py-3 outline-none focus:border-orange-400" />
 
           <textarea id="customerAddress" rows="4" placeholder="Full Delivery Address"
-            class="w-full bg-black/30 border border-white/10 rounded-2xl px-4 py-3 outline-none focus:border-orange-400"></textarea>
+            class="w-full min-w-0 bg-black/30 border border-white/10 rounded-2xl px-4 py-3 outline-none focus:border-orange-400 resize-none"></textarea>
 
-          <div class="flex gap-3">
+          <div class="flex flex-col sm:flex-row gap-3">
             <input id="couponInput" type="text" placeholder="Coupon Code"
-              class="flex-1 bg-black/30 border border-white/10 rounded-2xl px-4 py-3 outline-none focus:border-orange-400" />
+              class="w-full min-w-0 flex-1 bg-black/30 border border-white/10 rounded-2xl px-4 py-3 outline-none focus:border-orange-400" />
             <button onclick="applyCoupon()"
-              class="bg-orange-500 hover:bg-orange-600 transition px-5 py-3 rounded-2xl font-semibold">
+              class="w-full sm:w-auto bg-orange-500 hover:bg-orange-600 transition px-5 py-3 rounded-2xl font-semibold">
               Apply
             </button>
           </div>
 
-          <div id="couponMessage" class="text-sm text-white/70"></div>
+          <div id="couponMessage" class="text-sm text-white/70 break-words"></div>
 
           <div class="glass rounded-2xl p-4">
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between gap-4">
               <span class="text-white/70">Discount</span>
-              <span id="discountAmount" class="font-bold text-orange-400">৳0</span>
+              <span id="discountAmount" class="font-bold text-orange-400 shrink-0">৳0</span>
             </div>
-            <div class="flex items-center justify-between mt-3">
+            <div class="flex items-center justify-between gap-4 mt-3">
               <span class="text-white/70">Grand Total</span>
-              <span id="grandTotal" class="font-bold text-2xl text-orange-400">৳0</span>
+              <span id="grandTotal" class="font-bold text-xl sm:text-2xl text-orange-400 shrink-0">৳0</span>
             </div>
           </div>
 
           <button onclick="checkoutWhatsApp()"
-            class="w-full bg-green-500 hover:bg-green-600 transition px-6 py-4 rounded-2xl font-semibold text-lg">
+            class="w-full bg-green-500 hover:bg-green-600 transition px-6 py-4 rounded-2xl font-semibold text-base sm:text-lg">
             Confirm Order on WhatsApp
           </button>
         </div>
       </div>
 
-      <div id="quickCartTarget" class="glass rounded-[2rem] p-8">
+      <div id="quickCartTarget" class="glass rounded-[2rem] p-5 sm:p-8 min-w-0">
         <p class="text-orange-400 font-semibold mb-2">Cart Summary</p>
-        <h3 class="text-3xl font-extrabold mb-6">Your Selected Items</h3>
+        <h3 class="text-2xl sm:text-3xl font-extrabold mb-6">Your Selected Items</h3>
         <p class="text-white/60 mb-6">Open the cart drawer to update quantity or remove items anytime.</p>
 
         <button
@@ -464,7 +464,7 @@
 
         <div class="mt-8 glass rounded-2xl p-5">
           <p class="text-white/60 mb-2">Available Coupons</p>
-          <div class="space-y-2 text-sm">
+          <div class="space-y-2 text-sm break-words">
             <p><span class="text-orange-400 font-bold">KACCHI10</span> — 10% OFF (max ৳300)</p>
             <p><span class="text-orange-400 font-bold">RAKKHOSH50</span> — ৳50 OFF on ৳300+</p>
           </div>
@@ -474,8 +474,8 @@
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="max-w-7xl mx-auto px-6 py-16 fade-up">
-    <div class="glass rounded-[2rem] p-8 md:p-12 grid md:grid-cols-2 gap-10 items-center">
+  <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 fade-up">
+    <div class="glass rounded-[2rem] p-5 sm:p-8 md:p-12 grid md:grid-cols-2 gap-10 items-center">
       <div>
         <p class="text-orange-400 font-semibold mb-2">Contact Us</p>
         <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Ready to Order?</h2>
@@ -502,7 +502,7 @@
 
   <!-- Footer -->
   <footer class="border-t border-white/10 mt-10">
-    <div class="max-w-7xl mx-auto px-6 py-8 text-center text-white/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 text-center text-white/50">
       © 2026 Rakkhosh Kacchi House — All Rights Reserved
     </div>
   </footer>
@@ -510,7 +510,7 @@
   <!-- Floating WhatsApp -->
   <a href="https://wa.me/8801326814284?text=Hello%2C%20I%20want%20to%20order%20from%20Rakkhosh%20Kacchi%20House."
      target="_blank"
-     class="fixed bottom-6 right-6 z-[90] w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 transition grid place-items-center text-2xl shadow-2xl">
+     class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[90] w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-green-500 hover:bg-green-600 transition grid place-items-center text-xl sm:text-2xl shadow-2xl">
     💬
   </a>
 
@@ -518,8 +518,8 @@
   <div id="overlay" class="fixed inset-0 bg-black/60 backdrop-blur-sm opacity-0 pointer-events-none transition duration-300 z-[70]" onclick="closeCart()"></div>
 
   <!-- Cart Drawer -->
-  <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full sm:w-[420px] bg-[#120903] border-l border-white/10 z-[80] transform translate-x-full transition duration-300 flex flex-col">
-    <div class="p-6 border-b border-white/10 flex items-center justify-between">
+  <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-[92vw] sm:max-w-[420px] bg-[#120903] border-l border-white/10 z-[80] transform translate-x-full transition duration-300 flex flex-col">
+    <div class="p-5 sm:p-6 border-b border-white/10 flex items-center justify-between">
       <div>
         <h2 class="text-2xl font-bold">Your Cart</h2>
         <p class="text-white/50 text-sm">Review items before checkout</p>
@@ -527,14 +527,14 @@
       <button onclick="closeCart()" class="text-2xl hover:text-orange-400 transition">✕</button>
     </div>
 
-    <div id="cartItems" class="flex-1 overflow-y-auto p-6 space-y-4">
+    <div id="cartItems" class="flex-1 overflow-y-auto p-5 sm:p-6 space-y-4">
       <div class="text-white/50 text-center py-10">Cart is empty</div>
     </div>
 
-    <div class="border-t border-white/10 p-6 space-y-4">
-      <div class="flex items-center justify-between text-lg">
+    <div class="border-t border-white/10 p-5 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between text-lg gap-4">
         <span class="text-white/70">Subtotal</span>
-        <span id="cartSubtotal" class="font-bold text-orange-400">৳0</span>
+        <span id="cartSubtotal" class="font-bold text-orange-400 shrink-0">৳0</span>
       </div>
 
       <button

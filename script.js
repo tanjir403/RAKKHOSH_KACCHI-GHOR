@@ -69,11 +69,11 @@ function renderMenu() {
       <div class="p-6">
         <div class="flex items-start justify-between gap-4 mb-3">
           <h3 class="text-2xl font-bold">${item.name}</h3>
-          <span class="text-orange-400 font-bold text-xl">৳${item.price}</span>
+          <span class="text-orange-400 font-bold text-xl shrink-0">৳${item.price}</span>
         </div>
         <p class="text-white/60 leading-7 mb-6">${item.desc}</p>
 
-        <div class="flex items-center gap-3">
+        <div class="flex flex-col sm:flex-row items-stretch gap-3">
           <button
             onclick="addToCart(${item.id})"
             class="flex-1 bg-orange-500 hover:bg-orange-600 transition px-5 py-3 rounded-2xl font-semibold glow-orange"
@@ -152,7 +152,7 @@ function calculateDiscount(subtotal) {
 
   if (appliedCoupon === "KACCHI10") {
     const tenPercent = Math.round(subtotal * 0.10);
-    return Math.min(tenPercent, 300); // max discount ৳300
+    return Math.min(tenPercent, 300);
   }
 
   if (appliedCoupon === "RAKKHOSH50") {
@@ -185,23 +185,23 @@ function updateCartUI() {
   cartItems.innerHTML = cart.map(item => `
     <div class="glass rounded-3xl p-4">
       <div class="flex gap-4">
-        <img src="${item.image}" alt="${item.name}" class="w-24 h-24 object-cover rounded-2xl" />
-        <div class="flex-1">
+        <img src="${item.image}" alt="${item.name}" class="w-20 h-20 sm:w-24 sm:h-24 object-cover rounded-2xl shrink-0" />
+        <div class="flex-1 min-w-0">
           <div class="flex items-start justify-between gap-3">
-            <div>
-              <h3 class="font-bold text-lg">${item.name}</h3>
+            <div class="min-w-0">
+              <h3 class="font-bold text-base sm:text-lg break-words">${item.name}</h3>
               <p class="text-orange-400 font-semibold mt-1">৳${item.price}</p>
             </div>
-            <button onclick="removeItem(${item.id})" class="text-white/50 hover:text-red-400 transition">✕</button>
+            <button onclick="removeItem(${item.id})" class="text-white/50 hover:text-red-400 transition shrink-0">✕</button>
           </div>
 
-          <div class="mt-4 flex items-center justify-between">
+          <div class="mt-4 flex items-center justify-between gap-3">
             <div class="flex items-center gap-3">
               <button onclick="decreaseQty(${item.id})" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20">-</button>
               <span class="font-semibold">${item.qty}</span>
               <button onclick="increaseQty(${item.id})" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20">+</button>
             </div>
-            <div class="font-bold">৳${item.price * item.qty}</div>
+            <div class="font-bold shrink-0">৳${item.price * item.qty}</div>
           </div>
         </div>
       </div>
@@ -212,11 +212,13 @@ function updateCartUI() {
 function openCart() {
   cartDrawer.classList.add("cart-open");
   overlay.classList.add("overlay-show");
+  document.body.style.overflow = "hidden";
 }
 
 function closeCart() {
   cartDrawer.classList.remove("cart-open");
   overlay.classList.remove("overlay-show");
+  document.body.style.overflow = "";
 }
 
 function buyNowSingle(id) {
@@ -329,12 +331,10 @@ function scrollToOrderForm() {
   document.getElementById("orderFormSection").scrollIntoView({ behavior: "smooth" });
 }
 
-// navbar cart button
 if (cartBtn) {
   cartBtn.addEventListener("click", openCart);
 }
 
-// mobile menu
 if (menuToggle && mobileMenu) {
   menuToggle.addEventListener("click", () => {
     mobileMenu.classList.toggle("mobile-menu-open");
@@ -347,7 +347,6 @@ mobileLinks.forEach(link => {
   });
 });
 
-// scroll animation
 const observerItems = document.querySelectorAll(".fade-up");
 
 function showOnScroll() {
@@ -362,7 +361,6 @@ function showOnScroll() {
 window.addEventListener("scroll", showOnScroll);
 showOnScroll();
 
-// countdown
 let time = 3600;
 const timer = document.getElementById("timer");
 
